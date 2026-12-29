@@ -1,1 +1,326 @@
 
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>不同 AI 工具與使用模式在學習上的比較研究</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ font-family:"Noto Sans TC",Arial,sans-serif;
+ background:#f4f6fb;
+ color:#26344a;
+ line-height:1.8;
+}
+header{
+ background:linear-gradient(135deg,#172b50,#4169a8);
+ color:white;
+ padding:65px 20px;
+ text-align:center;
+}
+header h1{font-size:clamp(27px,5vw,42px);line-height:1.4}
+header p{max-width:750px;margin:auto;color:#e4ecfa}
+nav{
+ background:white;
+ padding:13px;
+ display:flex;
+ justify-content:center;
+ gap:22px;
+ flex-wrap:wrap;
+ position:sticky;
+ top:0;
+ z-index:10;
+ box-shadow:0 2px 8px #0001;
+}
+nav a{color:#31568e;text-decoration:none;font-weight:bold}
+nav a:hover{color:#168b83}
+main{max-width:1050px;margin:auto;padding:25px 18px}
+section{
+ background:white;
+ padding:25px;
+ margin:20px 0;
+ border-radius:15px;
+ box-shadow:0 4px 15px #0000000a;
+}
+h2{color:#31568e;border-bottom:2px solid #e7edf7;padding-bottom:10px}
+h3{color:#168b83}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:15px;
+}
+.card{
+ background:#f5f8fd;
+ border:1px solid #e0e8f4;
+ border-radius:12px;
+ padding:18px;
+}
+table{width:100%;border-collapse:collapse;margin-top:15px}
+th,td{border:1px solid #dce3ee;padding:11px;text-align:left;vertical-align:top}
+th{background:#eaf0fa;color:#294d80}
+.tag{
+ display:inline-block;
+ background:#e5f3f1;
+ color:#16766e;
+ border-radius:20px;
+ padding:3px 12px;
+ margin:3px;
+ font-size:14px;
+}
+.notice{
+ background:#eef8f6;
+ border-left:5px solid #168b83;
+ padding:15px;
+ border-radius:8px;
+}
+footer{text-align:center;padding:25px;color:#65748a}
+@media(max-width:600px){
+ section{padding:18px}
+ nav{gap:12px;font-size:13px}
+ table{font-size:13px}
+ th,td{padding:7px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<p>高中專題研究</p>
+<h1>不同 AI 工具與使用模式<br>在學習上的比較研究</h1>
+<p>比較不同 AI 工具與使用方式在解題、觀念講解及個人化教學上的差異。</p>
+</header>
+
+<nav>
+<a href="#motivation">研究動機</a>
+<a href="#goal">研究目標</a>
+<a href="#method">研究方法</a>
+<a href="#tools">AI 工具</a>
+<a href="#criteria">評分面向</a>
+<a href="#progress">研究流程</a>
+<a href="#result">研究結果</a>
+</nav>
+
+<main>
+
+<section id="motivation">
+<h2>01｜研究動機</h2>
+<p>
+隨著人工智慧技術發展，越來越多學生開始使用 AI 協助學習。
+然而，不同 AI 工具可能有不同的回答方式與教學特色，
+而提問方式也可能影響 AI 提供的內容。
+</p>
+<p>
+因此，本研究希望透過實際操作，比較不同 AI 工具及使用模式在學習上的表現，
+了解它們各自的優點、限制與差異。
+</p>
+</section>
+
+<section id="goal">
+<h2>02｜研究問題與目標</h2>
+<div class="notice">
+<strong>核心研究問題：</strong>
+不同 AI 工具與使用模式，在學習上的表現有什麼差異？
+</div>
+<h3>研究目標</h3>
+<ul>
+<li>比較不同 AI 工具在學習上的表現。</li>
+<li>觀察不同提問模式對 AI 回答內容的影響。</li>
+<li>分析 AI 在解題、觀念講解及個人化教學上的差異。</li>
+<li>透過評分與觀察紀錄，整理各工具的特色與限制。</li>
+</ul>
+</section>
+
+<section id="method">
+<h2>03｜研究對象與方法</h2>
+<div class="grid">
+<div class="card">
+<h3>研究對象</h3>
+<p>研究者本人一人，透過親自操作、觀察與紀錄進行研究。</p>
+</div>
+<div class="card">
+<h3>研究方式</h3>
+<p>實際操作、評分紀錄、回答觀察與比較分析。</p>
+</div>
+<div class="card">
+<h3>研究原則</h3>
+<p>盡可能使用相同或相近的學習任務，依照相同評分標準進行比較。</p>
+</div>
+</div>
+
+<h3>三種 AI 使用模式</h3>
+<table>
+<tr>
+<th>模式</th>
+<th>使用方式</th>
+<th>觀察重點</th>
+</tr>
+<tr>
+<td>A｜直接問答案</td>
+<td>直接詢問問題，請 AI 提供答案。</td>
+<td>答案是否正確、是否切合問題。</td>
+</tr>
+<tr>
+<td>B｜完整步驟與解說</td>
+<td>要求 AI 提供完整步驟與原因說明。</td>
+<td>步驟是否完整、解說是否清楚。</td>
+</tr>
+<tr>
+<td>C｜逐步引導</td>
+<td>請 AI 透過提示與提問引導，不立即給出答案。</td>
+<td>是否能引導思考並配合學習者需求。</td>
+</tr>
+</table>
+</section>
+
+<section id="tools">
+<h2>04｜比較的 AI 工具</h2>
+<div class="grid">
+<div class="card">
+<h3>Gemini</h3>
+<p>納入三種使用模式的比較，觀察其回答及教學表現。</p>
+</div>
+<div class="card">
+<h3>ChatGPT</h3>
+<p>納入三種使用模式的比較，觀察其回答及教學表現。</p>
+</div>
+<div class="card">
+<h3>Muse</h3>
+<p>納入三種使用模式的比較，觀察其回答及教學表現。</p>
+</div>
+</div>
+</section>
+
+<section id="criteria">
+<h2>05｜六大評分面向及細項</h2>
+<p>六大面向各以 1～5 分評分，總分最高 30 分。以下細項用來輔助觀察與紀錄。</p>
+
+<table>
+<tr>
+<th>評分面向</th>
+<th>細項觀察內容</th>
+</tr>
+<tr>
+<td>一、解題能力</td>
+<td>
+1. 答案正確性<br>
+2. 是否掌握題目要求<br>
+3. 回答是否切合問題
+</td>
+</tr>
+<tr>
+<td>二、解題步驟</td>
+<td>
+1. 步驟完整程度<br>
+2. 推理順序是否合理<br>
+3. 說明是否容易理解
+</td>
+</tr>
+<tr>
+<td>三、觀念講解</td>
+<td>
+1. 概念解釋是否正確<br>
+2. 是否能舉例輔助理解<br>
+3. 是否能說明觀念之間的關係
+</td>
+</tr>
+<tr>
+<td>四、錯誤分析</td>
+<td>
+1. 是否能發現錯誤<br>
+2. 是否能說明錯誤原因<br>
+3. 是否能提出修正方式
+</td>
+</tr>
+<tr>
+<td>五、個人化教學</td>
+<td>
+1. 是否能依需求調整難度<br>
+2. 是否能回應追問<br>
+3. 是否能配合學習者程度
+</td>
+</tr>
+<tr>
+<td>六、學習計畫</td>
+<td>
+1. 目標是否明確<br>
+2. 時間安排是否合理<br>
+3. 內容是否具體可執行
+</td>
+</tr>
+</table>
+</section>
+
+<section id="progress">
+<h2>06｜研究流程</h2>
+<div class="grid">
+<div class="card">
+<h3>第一階段</h3>
+<p>確定研究主題、研究問題與比較方向。</p>
+<span class="tag">研究規劃</span>
+</div>
+<div class="card">
+<h3>第二階段</h3>
+<p>選定三個 AI 工具，設計三種使用模式。</p>
+<span class="tag">研究設計</span>
+</div>
+<div class="card">
+<h3>第三階段</h3>
+<p>建立六大評分面向及細項觀察紀錄表。</p>
+<span class="tag">評分表設計</span>
+</div>
+<div class="card">
+<h3>第四階段</h3>
+<p>依照研究設計實際操作 AI，記錄回答與評分。</p>
+<span class="tag">實際測試</span>
+</div>
+<div class="card">
+<h3>第五階段</h3>
+<p>整理資料，比較不同工具與使用模式的差異。</p>
+<span class="tag">資料分析</span>
+</div>
+<div class="card">
+<h3>第六階段</h3>
+<p>依據實際研究資料撰寫結果與結論。</p>
+<span class="tag">研究報告</span>
+</div>
+</div>
+<p class="notice">研究流程依實際執行情況更新；尚未確認完成的工作不會預先標示為已完成。</p>
+</section>
+
+<section id="result">
+<h2>07｜研究結果與觀察</h2>
+<div class="notice">
+<strong>目前狀態：</strong>
+正式測試分數與觀察結果，待依照實際紀錄填入。
+</div>
+<p>
+後續將整理 Gemini、ChatGPT、Muse 在 A、B、C 三種使用模式下的評分，
+並比較六大面向的差異。
+</p>
+<p>
+研究結論將以實際測試與紀錄為依據，不預先認定哪一個 AI 工具或使用模式最好。
+</p>
+</section>
+
+<section>
+<h2>08｜研究意義</h2>
+<p>
+透過本研究，希望更了解不同 AI 工具及使用方式的特色，
+並讓學生在使用 AI 輔助學習時，能依照自己的學習需求選擇適合的方式。
+</p>
+</section>
+
+</main>
+
+<footer>
+AI 協助制定學習計畫｜期末專題研究<br>
+研究內容將依實際進度持續更新
+</footer>
+
+</body>
+</html>
+
